@@ -21,7 +21,7 @@ K = 80
 alpha = 0.5
 beta = 1
 cap = 80
-MAX_RATING_DIFF = 350
+MAX_RATING_DIFF = 200
 
 app = Flask(__name__, template_folder=os.path.join(BASE_DIR, "templates"), static_folder=os.path.join(BASE_DIR, "static"))
 

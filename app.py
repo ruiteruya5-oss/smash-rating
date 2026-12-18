@@ -15,7 +15,7 @@ beta = 1
 cap = 80
 DATA_FILE = os.path.join(BASE_DIR, "players.json")
 PAGE_SIZE = 10
-MAX_RATING_DIFF = 350
+MAX_RATING_DIFF = 200
 
 # =====================
 # データ読み込み
